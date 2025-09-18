@@ -1,0 +1,60 @@
+/* frontend/src/components/PostModal.scss */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 2rem;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 500px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+
+  h2 {
+    margin-top: 0;
+    color: #fff;
+  }
+
+  input, textarea {
+    width: 100%;
+    margin-top: 0.8rem;
+    padding: 0.8rem;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    background: rgba(255,255,255,0.15);
+    color: #fff;
+  }
+
+  .modal-actions {
+    margin-top: 1rem;
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.8rem;
+
+    button {
+      padding: 0.6rem 1rem;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    button[type="submit"] {
+      background: #4f46e5;
+      color: #fff;
+    }
+
+    button[type="button"] {
+      background: #aaa;
+      color: #000;
+    }
+  }
+}

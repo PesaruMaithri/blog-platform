@@ -1,0 +1,83 @@
+/* frontend/src/pages/Dashboard.scss */
+
+.dashboard-container {
+  min-height: 100vh;
+  padding: 2rem;
+  background: linear-gradient(135deg, #1e1e2f, #232946);
+  color: #eee;
+  font-family: 'Poppins', sans-serif;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+
+  h1 {
+    font-size: 2rem;
+    margin: 0;
+    color: #fff;
+  }
+
+  .subtitle {
+    color: #aaa;
+    font-size: 1rem;
+  }
+
+  .btn-primary {
+    background: #4f46e5;
+    border: none;
+    padding: 0.7rem 1.2rem;
+    color: #fff;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+
+    &:hover {
+      background: #6366f1;
+      transform: translateY(-2px);
+    }
+  }
+}
+
+.stats-row {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+
+  .stat-card {
+    flex: 1;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 1.5rem;
+    border-radius: 12px;
+    backdrop-filter: blur(10px);
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+
+    h3 {
+      font-size: 2rem;
+      margin: 0;
+      color: #fff;
+    }
+
+    p {
+      color: #aaa;
+      margin: 0.5rem 0 0;
+    }
+  }
+}
+
+.posts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+
+  .loading, .empty {
+    grid-column: 1 / -1;
+    text-align: center;
+    color: #bbb;
+    font-size: 1.2rem;
+  }
+}
